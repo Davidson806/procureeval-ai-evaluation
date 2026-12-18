@@ -4,7 +4,21 @@
 **Project Type:** AI Evaluation | Procurement Reconciliation | Quality Assurance  
 **Evaluation Models:** ChatGPT and Claude  
 **Test Cases:** PE-001 to PE-006
+Project Files
 
+* Evaluation Rubric
+* Model Comparison Results
+* Test Case Index
+* Consolidated Evaluation Report
+
+Individual Test Cases
+
+* PE-001
+* PE-002
+* PE-003
+* PE-004
+* PE-005
+* PE-006
 ## 1. Project Overview
 
 ProcureEval is a practical AI evaluation project designed to assess how effectively AI models analyse fictional procurement payment requests, reconcile financial records, identify discrepancies, and communicate payment risks.
