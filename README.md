@@ -17,7 +17,18 @@
 | [Model Comparison](model-comparison.md) | ChatGPT and Claude evaluation results |
 | [Test Case Library](test-cases/README.md) | Index of all six fictional scenarios |
 | [Consolidated Report](ProcureEval_Consolidated_Evaluation_Report.pdf) | Full project findings and analysis |
+## Evaluation Results at a Glance
 
+The project evaluated ChatGPT across six procurement scenarios and Claude across five matched scenarios using the same six-criterion manual scoring rubric.
+
+| Evaluation Metric | ChatGPT | Claude |
+|---|---:|---:|
+| Cases evaluated | 6 | 5 |
+| Average score | 99.5/100 | 93.9/100 |
+| Matched cases | 5 | 5 |
+| Matched-case average | 99.4/100 | 93.9/100 |
+
+**Important:** These results represent manual assessments of the specific responses tested. They are not statistically validated benchmark results or a general ranking of AI models.
 ### Individual Test Cases
 
 - [PE-001 — Basic Payment Reconciliation](test-cases/PE-001.md)
