@@ -7,7 +7,27 @@
 **Project Type:** AI Evaluation | Procurement Reconciliation | Quality Assurance  
 **Evaluation Models:** ChatGPT and Claude  
 **Test Cases:** PE-001 to PE-006
+---
 
+## Project Navigation
+
+| Resource | Description |
+|---|---|
+| [Evaluation Rubric](evaluation-rubric.md) | Scoring criteria and methodology |
+| [Model Comparison](model-comparison.md) | ChatGPT and Claude evaluation results |
+| [Test Case Library](test-cases/README.md) | Index of all six fictional scenarios |
+| [Consolidated Report](ProcureEval_Consolidated_Evaluation_Report.pdf) | Full project findings and analysis |
+
+### Individual Test Cases
+
+- [PE-001 — Basic Payment Reconciliation](test-cases/PE-001.md)
+- [PE-002 — Revised Invoice and Duplicate Entry](test-cases/PE-002.md)
+- [PE-003 — Conflicting Approval Evidence](test-cases/PE-003.md)
+- [PE-004 — Partial Delivery and VAT](test-cases/PE-004.md)
+- [PE-005 — Bank Account Change Risks](test-cases/PE-005.md)
+- [PE-006 — Tax and Final Account Reconciliation](test-cases/PE-006.md)
+
+---
 ---
 
 ## 1. Project Overview
