@@ -5,6 +5,48 @@
 This document presents the comparative results of ChatGPT and Claude across the ProcureEval fictional procurement evaluation cases.
 
 Both models were assessed using the same six-criterion evaluation rubric. Each response was reviewed for numerical accuracy, factual accuracy, completeness, instruction-following, reasoning and traceability, and risk identification.
+Evaluation Methodology
+
+ProcureEval used a structured, manual evaluation process to compare AI-generated responses to fictional procurement reconciliation scenarios.
+
+1. Evaluation Process
+
+* The same procurement test scenarios were submitted to ChatGPT and Claude.
+* Each model’s response was assessed independently against the same evaluation rubric.
+* The assessment focused on numerical accuracy, factual accuracy, completeness, instruction-following, reasoning and traceability, and risk identification.
+* Scores were assigned based on the quality and accuracy of each response against the evidence supplied in the test case.
+
+2. Scoring Framework
+
+Each response was evaluated using six weighted criteria:
+
+Evaluation Criterion	Weight
+Numerical Accuracy	25%
+Factual Accuracy	20%
+Completeness	15%
+Instruction-Following	15%
+Reasoning and Traceability	15%
+Risk Identification	10%
+Total	100%
+
+Each criterion received a rating from 1 to 5.
+
+The weighted score was calculated using:
+
+Weighted Score = (Criterion Rating ÷ 5) × Criterion Weight
+
+The final score was the sum of the six weighted criterion scores.
+
+3. Evaluation Scope
+
+* Six fictional procurement test cases were evaluated using ChatGPT.
+* Five of those cases were also evaluated using Claude.
+* PE-001 was not included in the Claude comparison.
+* Both models were assessed using the same rubric for the five matched cases.
+
+4. Assessment Limitations
+
+This was a manual, scenario-based evaluation. The findings represent the specific responses assessed and should not be interpreted as a statistically validated benchmark or a general ranking of either AI model.
 
 ## 2. Consolidated Scores
 
