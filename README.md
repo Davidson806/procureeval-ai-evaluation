@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="procureeval-banner.png" alt="ProcureEval — Business and Procurement AI Evaluation and Quality Assurance" width="100%">
+</p>  
 # ProcureEval — Business & Procurement AI Evaluation and Quality Assurance
 
 **Created by:** Davidson Iwuanyanwu  
