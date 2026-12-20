@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="procureeval-banner.png" alt="ProcureEval — Business and Procurement AI Evaluation and Quality Assurance" width="100%">
+  <img src="procureeval%20banner.png" alt="ProcureEval — Business and Procurement AI Evaluation and Quality Assurance" width="100%">
 </p>  
 # ProcureEval — Business & Procurement AI Evaluation and Quality Assurance
 
