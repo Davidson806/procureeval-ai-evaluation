@@ -77,6 +77,40 @@ Key Observations
 * Both models demonstrated strong performance in several scenarios, but their responses differed in handling conflicting evidence and payment-control risks.
 
 Interpretation: These observations apply only to the responses evaluated in this project. They do not establish that one model is universally better than the other.
+Practical Findings and Lessons
+
+The evaluation highlighted several important considerations when using AI for procurement and financial reconciliation tasks.
+
+1. Numerical Accuracy Is Not Enough
+
+An AI response may calculate totals correctly while still relying on unsupported assumptions about delivery, approvals, payment allocation, or outstanding balances.
+
+2. Evidence Must Support Every Conclusion
+
+Payment recommendations should be based on verifiable documents, including purchase orders, invoices, goods received notes, service reports, payment records, and approval evidence.
+
+3. Conflicting Records Require Careful Classification
+
+Revised invoices, duplicate register entries, partial payments, advances, and vendor statements must be distinguished before calculating a payable balance.
+
+4. Risk Identification Is Essential
+
+The test cases demonstrated the importance of detecting risks such as:
+
+* Duplicate payment entries.
+* Unapproved variations.
+* Unverified supplier bank-account changes.
+* Unsupported delivery or service charges.
+* Unconfirmed advance-payment recovery.
+* Undelivered or uncertified work.
+
+5. Human Verification Remains Necessary
+
+AI can support procurement analysis, reconciliation, and exception detection. However, payment approval should remain subject to organisational controls, supporting documentation, and authorised human review.
+
+Overall Lesson
+
+Reliable AI-assisted procurement evaluation requires more than correct arithmetic. It requires evidence-based reasoning, traceability, careful treatment of uncertainty, and appropriate payment controls.
 
 ## 3. Average Scores
 
