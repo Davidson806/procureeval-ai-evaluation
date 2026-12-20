@@ -58,6 +58,25 @@ This was a manual, scenario-based evaluation. The findings represent the specifi
 | PE-004 | 100/100 | 97/100 |
 | PE-005 | 98.5/100 | 96/100 |
 | PE-006 | 100/100 | 85/100 |
+Case-by-Case Score Comparison
+
+Test Case	ChatGPT	Claude	Difference
+PE-002	98.5	98.5	0
+PE-003	100	93	7
+PE-004	100	97	3
+PE-005	98.5	96	2.5
+PE-006	100	85	15
+Matched-Case Average	99.4	93.9	5.5
+
+Key Observations
+
+* ChatGPT achieved a higher average score across the five matched cases.
+* Both models achieved the same score in PE-002.
+* The largest score difference occurred in PE-006, involving VAT, withholding tax, retention, and advance-payment reconciliation.
+* Claude’s PE-006 response assumed full advance recovery without sufficient evidence, affecting its assessment.
+* Both models demonstrated strong performance in several scenarios, but their responses differed in handling conflicting evidence and payment-control risks.
+
+Interpretation: These observations apply only to the responses evaluated in this project. They do not establish that one model is universally better than the other.
 
 ## 3. Average Scores
 
