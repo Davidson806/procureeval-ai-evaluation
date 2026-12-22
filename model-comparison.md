@@ -186,4 +186,20 @@ These results should be interpreted within the project's limited scope. They ref
 - Claude was not evaluated on PE-001.
 - Scores were assigned through manual rubric-based review.
 - Results apply only to the specific responses evaluated.
-- The findings should not be generalized to all procurement tasks or future model versions.
+- The findings should not be generalized to all procurement tasks or future model versions. 
+## Conclusion
+
+ProcureEval demonstrates a structured approach to evaluating AI-generated outputs in procurement and financial reconciliation workflows.
+
+Through six fictional test scenarios, the project examined how ChatGPT and Claude handled numerical calculations, conflicting documentation, payment records, approval requirements, and financial risks.
+
+The results show the value of applying consistent evaluation criteria rather than relying solely on whether an AI-generated response appears convincing.
+
+The project also demonstrates practical skills in:
+- AI response evaluation and quality assurance.
+- Procurement reconciliation and payment-control analysis.
+- Structured scoring and comparative assessment.
+- Evidence-based reasoning and risk identification.
+- Documentation and technical communication.
+
+**Final takeaway:** AI can strengthen procurement workflows when its outputs are evaluated critically, supported by evidence, and subject to appropriate human oversight.
